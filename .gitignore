@@ -1,0 +1,41 @@
+# Backend (Laravel)
+backend/vendor/
+backend/node_modules/
+backend/public/hot
+backend/public/storage
+backend/storage/*.key
+backend/.env
+backend/.env.production
+backend/.phpunit.result.cache
+backend/npm-debug.log
+backend/yarn-error.log
+
+# AI Service
+ai-service/venv/
+ai-service/__pycache__/
+ai-service/*.pyc
+ai-service/.env
+ai-service/env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+backend/storage/logs/*.log
+
+# Database
+*.sqlite
+*.db
+
+# Environment
+.env.backup
+.env.php
